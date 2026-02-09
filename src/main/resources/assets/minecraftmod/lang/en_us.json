@@ -1,0 +1,20 @@
+{
+  "itemGroup.minecraftmod": "Minecraft Mod",
+  "item.minecraftmod.ruby": "Ruby",
+  "item.minecraftmod.raw_ruby": "Raw Ruby",
+  "item.minecraftmod.ruby_sword": "Ruby Sword",
+  "item.minecraftmod.ruby_pickaxe": "Ruby Pickaxe",
+  "item.minecraftmod.ruby_axe": "Ruby Axe",
+  "item.minecraftmod.ruby_shovel": "Ruby Shovel",
+  "item.minecraftmod.ruby_hoe": "Ruby Hoe",
+  "item.minecraftmod.ruby_helmet": "Ruby Helmet",
+  "item.minecraftmod.ruby_chestplate": "Ruby Chestplate",
+  "item.minecraftmod.ruby_leggings": "Ruby Leggings",
+  "item.minecraftmod.ruby_boots": "Ruby Boots",
+  "block.minecraftmod.ruby_block": "Ruby Block",
+  "block.minecraftmod.ruby_ore": "Ruby Ore",
+  "block.minecraftmod.deepslate_ruby_ore": "Deepslate Ruby Ore",
+  "block.minecraftmod.ruby_stairs": "Ruby Stairs",
+  "block.minecraftmod.ruby_slab": "Ruby Slab",
+  "block.minecraftmod.ruby_wall": "Ruby Wall"
+}

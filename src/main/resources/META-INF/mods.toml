@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="minecraftmod"
+version="1.0.0"
+displayName="Minecraft Mod"
+description='''
+A Minecraft mod that adds new items, blocks, and features to the game.
+'''
+
+[[dependencies.minecraftmod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[49,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.minecraftmod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.4,1.21)"
+    ordering="NONE"
+    side="BOTH"
